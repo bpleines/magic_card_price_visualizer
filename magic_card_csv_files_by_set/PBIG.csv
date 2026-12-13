@@ -1,15 +1,30 @@
 name,cmc,release_year,price,color,image,type_line,artist
-Fomori Vault,0,2025,10.03,#8c8d8b,https://cards.scryfall.io/normal/front/b/f/bf5c3883-ca22-4850-9721-d1acb16acbd8.jpg?1783905803,Land,Jonas De Ro
-Generous Plunderer,2,2026,12.18,#ff1a1a,https://cards.scryfall.io/normal/front/2/7/27083f9c-25c0-4f32-947a-08b976d0b06c.jpg?1783903943,Creature — Human Rogue,Alexander Mokhov
-Grand Abolisher,2,2026,16.78,#ffffff,https://cards.scryfall.io/normal/front/7/5/7527e053-ce28-4979-9cec-267e4e17e28d.jpg?1783904329,Creature — Human Cleric,Aurore Folny
-Harvester of Misery,5,2026,3.33,#000000,https://cards.scryfall.io/normal/front/2/5/25214514-61db-4c0c-b472-98d8860b8617.jpg?1783903944,Creature — Spirit,Jorge Jacinto
-Lotus Ring,3,2025,1.01,#8c8d8b,https://cards.scryfall.io/normal/front/0/a/0a378317-92de-4117-b3b5-70773fc17a6c.jpg?1783905803,Artifact — Equipment,Alayna Danner
-Molten Duplication,2,2026,13.4,#ff1a1a,https://cards.scryfall.io/normal/front/1/0/1083552e-8002-486d-b23c-93f2c317a6f9.jpg?1783903943,Sorcery,Justyna Dura
-Omenpath Journey,4,2026,1.69,#087500,https://cards.scryfall.io/normal/front/6/1/61f4a9a5-ef16-41d0-af79-fe470912ad91.jpg?1783903942,Enchantment,Nereida
-Sandstorm Salvager,3,2026,1.65,#087500,https://cards.scryfall.io/normal/front/2/0/20619a08-1d10-4e55-a174-20d6b8097538.jpg?1783903943,Creature — Human Artificer,Francis Tneh
-Simulacrum Synthesizer,3,2025,27.8,#341aff,https://cards.scryfall.io/normal/front/d/5/d55b6a43-8961-4bbb-bd4a-c6c7d29f7234.jpg?1783905805,Artifact,Anton Solovianchyk
-Sword of Wealth and Power,3,2026,18.89,#8c8d8b,https://cards.scryfall.io/normal/front/7/c/7c801275-226e-43a0-8440-cfe8ef717b03.jpg?1783904324,Artifact — Equipment,Dominik Mayer
-Tarnation Vista,0,2025,0.65,#8c8d8b,https://cards.scryfall.io/normal/front/b/6/b6ef413a-467a-4f54-a2c7-06baecd5f310.jpg?1783905802,Land,Alayna Danner
-Torpor Orb,2,2026,8.85,#8c8d8b,https://cards.scryfall.io/normal/front/9/2/922ff3b1-abd5-47e8-a930-49ade8299eae.jpg?1783904324,Artifact,Robin Olausson
-Vaultborn Tyrant,7,2026,29.85,#087500,https://cards.scryfall.io/normal/front/3/f/3ff26cbe-eb5d-444b-9de2-51dd85d0a492.jpg?1783904326,Creature — Dinosaur,Loïc Canavaggia
-Worldwalker Helm,3,2025,2.61,#341aff,https://cards.scryfall.io/normal/front/5/4/54a5deb8-7439-40b2-84bc-95dbde805d22.jpg?1783905803,Artifact,Camille Alquier
+Ancient Cornucopia,3,2026,2.19,#087500,https://cards.scryfall.io/normal/front/4/2/42dd82f0-fc54-4f4e-9278-fa3c02bd27a9.jpg?1792900508,Artifact,Bartek Fedyczak
+Collector's Cage,2,2026,0.74,#ffffff,https://cards.scryfall.io/normal/front/7/a/7aea5c46-0416-4187-8c29-1a1287b45c86.jpg?1792900890,Artifact,Bartek Fedyczak
+Esoteric Duplicator,3,2026,1.99,#341aff,https://cards.scryfall.io/normal/front/2/2/2253aa1b-0fc1-47f9-9454-81f2c9e89f33.jpg?1792900775,Artifact — Clue,Anton Solovianchyk
+Fomori Vault,0,2025,14.33,#8c8d8b,https://cards.scryfall.io/normal/front/b/f/bf5c3883-ca22-4850-9721-d1acb16acbd8.jpg?1783905803,Land,Jonas De Ro
+Generous Plunderer,2,2026,18.8,#ff1a1a,https://cards.scryfall.io/normal/front/2/7/27083f9c-25c0-4f32-947a-08b976d0b06c.jpg?1783903943,Creature — Human Rogue,Alexander Mokhov
+Grand Abolisher,2,2026,17.99,#ffffff,https://cards.scryfall.io/normal/front/7/5/7527e053-ce28-4979-9cec-267e4e17e28d.jpg?1783904329,Creature — Human Cleric,Aurore Folny
+Greed's Gambit,4,2026,0.25,#000000,https://cards.scryfall.io/normal/front/6/b/6b07fbdc-ceb1-4041-a118-079fe740cc77.jpg?1792900790,Enchantment,Inkognit
+Harvester of Misery,5,2026,2.19,#000000,https://cards.scryfall.io/normal/front/2/5/25214514-61db-4c0c-b472-98d8860b8617.jpg?1783903944,Creature — Spirit,Jorge Jacinto
+Hostile Investigator,4,2026,1.0,#000000,https://cards.scryfall.io/normal/front/3/f/3f03a070-e0ea-4160-b13e-41e5ba56497f.jpg?1792900651,Creature — Ogre Rogue Detective,Andrew Mar
+Legion Extruder,2,2026,0.71,#ff1a1a,https://cards.scryfall.io/normal/front/e/3/e3ad416a-6b64-4e2e-8b3d-842895ca71e1.jpg?1792900656,Artifact,Anton Solovianchyk
+Loot- the Key to Everything,3,2026,0.44,#d78f42,https://cards.scryfall.io/normal/front/e/7/e7b0f06a-0992-4e1b-8a36-7ae300e643a8.jpg?1792900721,Legendary Creature — Beast Noble,Rudy Siswanto
+Lost Jitte,1,2026,2.71,#8c8d8b,https://cards.scryfall.io/normal/front/f/f/ff0a04b9-87fe-4c32-8ff8-f30f32ff01eb.jpg?1792900730,Legendary Artifact — Equipment,Yeong-Hao Han
+Lotus Ring,3,2025,1.13,#8c8d8b,https://cards.scryfall.io/normal/front/0/a/0a378317-92de-4117-b3b5-70773fc17a6c.jpg?1783905803,Artifact — Equipment,Alayna Danner
+Memory Vessel,5,2026,0.99,#ff1a1a,https://cards.scryfall.io/normal/front/5/5/5502504f-7d5d-4a2f-b0f3-7dbc7d0078b3.jpg?1792900687,Artifact,Diego Gisbert
+Molten Duplication,2,2026,14.34,#ff1a1a,https://cards.scryfall.io/normal/front/1/0/1083552e-8002-486d-b23c-93f2c317a6f9.jpg?1783903943,Sorcery,Justyna Dura
+Nexus of Becoming,6,2026,3.5,#8c8d8b,https://cards.scryfall.io/normal/front/b/6/b6686690-e11f-4540-8b7b-b5d265d43007.jpg?1792900735,Artifact,Adam Volker
+Oltec Matterweaver,3,2026,5.0,#ffffff,https://cards.scryfall.io/normal/front/5/f/5fb31aa3-4676-4283-a92d-22f2e4a59203.jpg?1792900767,Creature — Human Artificer,Villarrte
+Omenpath Journey,4,2026,1.49,#087500,https://cards.scryfall.io/normal/front/6/1/61f4a9a5-ef16-41d0-af79-fe470912ad91.jpg?1783903942,Enchantment,Nereida
+Pest Control,2,2026,2.07,#d78f42,https://cards.scryfall.io/normal/front/0/8/08bb3cc3-b335-40b7-9150-744963e8d7da.jpg?1792900725,Sorcery,Jonas De Ro
+Rest in Peace,2,2026,1.98,#ffffff,https://cards.scryfall.io/normal/front/5/2/52b551ad-5e9c-45b3-85d8-bf25a4eff424.jpg?1792900771,Enchantment,Grady Frederick
+Sandstorm Salvager,3,2026,0.77,#087500,https://cards.scryfall.io/normal/front/2/0/20619a08-1d10-4e55-a174-20d6b8097538.jpg?1783903943,Creature — Human Artificer,Francis Tneh
+Simulacrum Synthesizer,3,2025,27.44,#341aff,https://cards.scryfall.io/normal/front/d/5/d55b6a43-8961-4bbb-bd4a-c6c7d29f7234.jpg?1783905805,Artifact,Anton Solovianchyk
+Sword of Wealth and Power,3,2026,21.0,#8c8d8b,https://cards.scryfall.io/normal/front/7/c/7c801275-226e-43a0-8440-cfe8ef717b03.jpg?1783904324,Artifact — Equipment,Dominik Mayer
+Tarnation Vista,0,2025,0.8,#8c8d8b,https://cards.scryfall.io/normal/front/b/6/b6ef413a-467a-4f54-a2c7-06baecd5f310.jpg?1783905802,Land,Alayna Danner
+Territory Forge,5,2026,0.82,#ff1a1a,https://cards.scryfall.io/normal/front/b/c/bcab5421-a7c6-4239-b85f-6057fd766b57.jpg?1792900691,Artifact,Mirko Failoni
+Torpor Orb,2,2026,5.35,#8c8d8b,https://cards.scryfall.io/normal/front/9/2/922ff3b1-abd5-47e8-a930-49ade8299eae.jpg?1783904324,Artifact,Robin Olausson
+Transmutation Font,5,2026,3.57,#8c8d8b,https://cards.scryfall.io/normal/front/e/a/ea6d528b-4d2b-40ed-b15f-04f670d56ab7.jpg?1792900861,Artifact,Mark Poole
+Vaultborn Tyrant,7,2026,40.83,#087500,https://cards.scryfall.io/normal/front/3/f/3ff26cbe-eb5d-444b-9de2-51dd85d0a492.jpg?1783904326,Creature — Dinosaur,Loïc Canavaggia
+Worldwalker Helm,3,2025,3.86,#341aff,https://cards.scryfall.io/normal/front/5/4/54a5deb8-7439-40b2-84bc-95dbde805d22.jpg?1783905803,Artifact,Camille Alquier
